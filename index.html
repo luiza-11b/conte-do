@@ -12,12 +12,12 @@
 
     <main>
         <section id="cascata">
-            <h2>Como funciona a regra da cascata no CSS</h2>
+            <h2>Como funciona a regra da cascata no CSS: </h2>
             <p>A regra da cascata no CSS funciona determinando qual declaração de estilo se aplica a um elemento quando múltiplas regras entram em conflito. A cascata considera a origem (estilo do navegador, do autor, do utilizador) e o uso de <code>!important</code> (que eleva a prioridade de uma regra). Se os conflitos persistirem, são considerados a especificidade dos seletores e, por fim, a ordem em que as regras são declaradas, onde as regras mais baixas na página vencem.</p>
         </section>
 
         <section id="especificidade">
-            <h2>Especificidade</h2>
+            <h2>Especificidade: </h2>
             <p>Especificidade é a regra que define qual estilo CSS será aplicado quando há conflito entre seletores.</p>
             <p><strong>Diferenças:</strong></p>
             <ul>
@@ -28,14 +28,14 @@
         </section>
 
         <section id="combinadores">
-            <h2>Combinação de seletores</h2>
+            <h2>Combinação de seletores: </h2>
             <p>1. <strong>Seletor com espaço:</strong> <code>.primeiro h1</code> seleciona todos os <code>&lt;h1&gt;</code> dentro de um elemento com a classe <code>.primeiro</code>, em qualquer nível.</p>
             <p>2. <strong>Seletor filho direto:</strong> <code>.primeira > h1</code> seleciona apenas os <code>&lt;h1&gt;</code> que são filhos diretos de <code>.primeira</code>.</p>
             <p>3. <strong>Seletor de irmão imediato:</strong> <code>.primeira h1 + h1</code> seleciona o <code>&lt;h1&gt;</code> que vem imediatamente depois de outro <code>&lt;h1&gt;</code> dentro de <code>.primeira</code>.</p>
         </section>
 
         <section id="pseudoclasses">
-            <h2>Pseudo-classes</h2>
+            <h2>Pseudo-classes: </h2>
             <ul>
                 <li>first-child: seleciona o primeiro filho de um elemento pai.</li>
                 <li>last-child: seleciona o último filho de um elemento pai.</li>
@@ -45,13 +45,13 @@
         </section>
 
         <section id="display">
-            <h2>Diferenças entre display inline e display block</h2>
+            <h2>Diferenças entre display inline e display block: </h2>
             <p><strong>Inline:</strong> O elemento não quebra a linha, ficando junto de outros elementos na mesma linha. Largura e altura não podem ser definidas; ele se ajusta ao conteúdo. Pode usar padding e margin (mas apenas horizontalmente funciona bem). Exemplos: <code>span, a, strong, em</code>.</p>
             <p><strong>Block:</strong> O elemento ocupa a largura total disponível e quebra a linha antes e depois. Largura e altura podem ser definidas livremente. Pode usar margin, padding, width e height em todas as direções. Exemplos: <code>div, p, h1-h6, section, header, footer</code>.</p>
         </section>
 
         <section id="elementos">
-            <h2>Elementos por padrão</h2>
+            <h2>Elementos por padrão: </h2>
             <ul>
                 <li>Display inline: <code>span, a, strong, em, b, i, img</code></li>
                 <li>Display block: <code>div, p, h1-h6, section, header, footer, article, nav</code></li>
@@ -59,12 +59,12 @@
         </section>
 
         <section id="boxmodel">
-            <h2>Margin, Padding e Border</h2>
+            <h2>Margin, Padding e Border: </h2>
             <p><strong>Margin:</strong> espaço fora da borda do elemento, separando-o de outros elementos. Pode ser definido individualmente: <code>margin-top</code>, <code>margin-bottom</code>, <code>margin-left</code>, <code>margin-right</code>. Sufixos: block (vertical), inline (horizontal).</p>
             <p><strong>Padding:</strong> espaço dentro da borda, entre o conteúdo e a borda. Pode ser definido individualmente: <code>padding-top</code>, <code>padding-bottom</code>, <code>padding-left</code>, <code>padding-right</code>. Sufixos: block (vertical), inline (horizontal).</p>
             <p><strong>Border:</strong> define a borda do elemento, sua largura, estilo e cor. Pode ser individual: <code>border-top</code>, <code>border-bottom</code>, <code>border-left</code>, <code>border-right</code>.</p>
 
-            <h3>Shorthand (atalhos)</h3>
+            <h3>Shorthand atalhos: </h3>
             <ul>
                 <li>1 valor: <code>margin: 10px;</code> aplica em todos os lados; <code>padding: 5px;</code> aplica em todos os lados</li>
                 <li>2 valores: <code>margin: 10px 20px;</code> vertical | horizontal; <code>padding: 5px 15px;</code> top/bottom | left/right</li>
@@ -74,12 +74,12 @@
         </section>
 
         <section id="boxsizing">
-            <h2>Box-sizing</h2>
+            <h2>Box-sizing:</h2>
             <p>A propriedade <code>box-sizing: border-box</code> faz com que a largura e altura de um elemento já incluam o padding e a borda, facilitando o cálculo do tamanho total. Sem ela, a largura definida considera somente o conteúdo, e o padding e a borda aumentam o tamanho total do elemento.</p>
         </section>
     </main>
     <header>
-      <h1 id="inicio">Guia Completo de CSS</h1>
+      <h1 id="inicio">Reveja aonde ficou com dúvida:</h1>
       <nav>
           <a href="#cascata">Cascata</a> |
           <a href="#especificidade">Especificidade</a> |
