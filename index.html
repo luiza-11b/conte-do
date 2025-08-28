@@ -1,14 +1,96 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-br">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
+  <title>Conteúdo</title>
   <link href='/style.css' rel='stylesheet'>
 </head>
+
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+  <h1>Conteúdo: Tudo que você precisa saber</h1>
+
+    <main>
+        <section id="cascata">
+            <h2>Como funciona a regra da cascata no CSS</h2>
+            <p>A regra da cascata no CSS funciona determinando qual declaração de estilo se aplica a um elemento quando múltiplas regras entram em conflito. A cascata considera a origem (estilo do navegador, do autor, do utilizador) e o uso de <code>!important</code> (que eleva a prioridade de uma regra). Se os conflitos persistirem, são considerados a especificidade dos seletores e, por fim, a ordem em que as regras são declaradas, onde as regras mais baixas na página vencem.</p>
+        </section>
+
+        <section id="especificidade">
+            <h2>Especificidade</h2>
+            <p>Especificidade é a regra que define qual estilo CSS será aplicado quando há conflito entre seletores.</p>
+            <p><strong>Diferenças:</strong></p>
+            <ul>
+                <li>Tag → menos específico, aplica a todos os elementos da tag.</li>
+                <li>Classe → mais específico que tag, aplica a elementos com a classe.</li>
+                <li>ID → mais específico de todos, aplica ao elemento com aquele ID.</li>
+            </ul>
+        </section>
+
+        <section id="combinadores">
+            <h2>Combinação de seletores</h2>
+            <p>1. <strong>Seletor com espaço:</strong> <code>.primeiro h1</code> seleciona todos os <code>&lt;h1&gt;</code> dentro de um elemento com a classe <code>.primeiro</code>, em qualquer nível.</p>
+            <p>2. <strong>Seletor filho direto:</strong> <code>.primeira > h1</code> seleciona apenas os <code>&lt;h1&gt;</code> que são filhos diretos de <code>.primeira</code>.</p>
+            <p>3. <strong>Seletor de irmão imediato:</strong> <code>.primeira h1 + h1</code> seleciona o <code>&lt;h1&gt;</code> que vem imediatamente depois de outro <code>&lt;h1&gt;</code> dentro de <code>.primeira</code>.</p>
+        </section>
+
+        <section id="pseudoclasses">
+            <h2>Pseudo-classes</h2>
+            <ul>
+                <li>first-child: seleciona o primeiro filho de um elemento pai.</li>
+                <li>last-child: seleciona o último filho de um elemento pai.</li>
+                <li>nth-child(n): seleciona o n-ésimo filho de um elemento pai, independentemente do tipo.</li>
+                <li>nth-of-type(n): seleciona o n-ésimo filho de um tipo específico de elemento.</li>
+            </ul>
+        </section>
+
+        <section id="display">
+            <h2>Diferenças entre display inline e display block</h2>
+            <p><strong>Inline:</strong> O elemento não quebra a linha, ficando junto de outros elementos na mesma linha. Largura e altura não podem ser definidas; ele se ajusta ao conteúdo. Pode usar padding e margin (mas apenas horizontalmente funciona bem). Exemplos: <code>span, a, strong, em</code>.</p>
+            <p><strong>Block:</strong> O elemento ocupa a largura total disponível e quebra a linha antes e depois. Largura e altura podem ser definidas livremente. Pode usar margin, padding, width e height em todas as direções. Exemplos: <code>div, p, h1-h6, section, header, footer</code>.</p>
+        </section>
+
+        <section id="elementos">
+            <h2>Elementos por padrão</h2>
+            <ul>
+                <li>Display inline: <code>span, a, strong, em, b, i, img</code></li>
+                <li>Display block: <code>div, p, h1-h6, section, header, footer, article, nav</code></li>
+            </ul>
+        </section>
+
+        <section id="boxmodel">
+            <h2>Margin, Padding e Border</h2>
+            <p><strong>Margin:</strong> espaço fora da borda do elemento, separando-o de outros elementos. Pode ser definido individualmente: <code>margin-top</code>, <code>margin-bottom</code>, <code>margin-left</code>, <code>margin-right</code>. Sufixos: block (vertical), inline (horizontal).</p>
+            <p><strong>Padding:</strong> espaço dentro da borda, entre o conteúdo e a borda. Pode ser definido individualmente: <code>padding-top</code>, <code>padding-bottom</code>, <code>padding-left</code>, <code>padding-right</code>. Sufixos: block (vertical), inline (horizontal).</p>
+            <p><strong>Border:</strong> define a borda do elemento, sua largura, estilo e cor. Pode ser individual: <code>border-top</code>, <code>border-bottom</code>, <code>border-left</code>, <code>border-right</code>.</p>
+
+            <h3>Shorthand (atalhos)</h3>
+            <ul>
+                <li>1 valor: <code>margin: 10px;</code> aplica em todos os lados; <code>padding: 5px;</code> aplica em todos os lados</li>
+                <li>2 valores: <code>margin: 10px 20px;</code> vertical | horizontal; <code>padding: 5px 15px;</code> top/bottom | left/right</li>
+                <li>3 valores: <code>margin: 10px 20px 30px;</code> top | horizontal | bottom; <code>padding: 5px 15px 10px;</code> top | horizontal | bottom</li>
+                <li>4 valores: <code>margin: 10px 15px 20px 5px;</code> top | right | bottom | left; <code>padding: 5px 10px 15px 20px;</code> top | right | bottom | left</li>
+            </ul>
+        </section>
+
+        <section id="boxsizing">
+            <h2>Box-sizing</h2>
+            <p>A propriedade <code>box-sizing: border-box</code> faz com que a largura e altura de um elemento já incluam o padding e a borda, facilitando o cálculo do tamanho total. Sem ela, a largura definida considera somente o conteúdo, e o padding e a borda aumentam o tamanho total do elemento.</p>
+        </section>
+    </main>
+    <header>
+      <h1 id="inicio">Guia Completo de CSS</h1>
+      <nav>
+          <a href="#cascata">Cascata</a> |
+          <a href="#especificidade">Especificidade</a> |
+          <a href="#combinadores">Combinadores</a> |
+          <a href="#pseudoclasses">Pseudo-classes</a> |
+          <a href="#display">Display</a> |
+          <a href="#elementos">Elementos padrão</a> |
+          <a href="#boxmodel">Box Model</a> |
+          <a href="#boxsizing">Box-sizing</a>
+      </nav>
+  </header>
 </body>
+
 </html>
